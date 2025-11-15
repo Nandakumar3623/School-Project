@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>News and Events</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="logo.png">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css" type="text/css"/>
+
+        <style>
+            
+            .news
+            {
+                text-align: left;
+                font-family:sans-serif;
+                font-size:15px;
+                padding:10px;
+                margin-top:90px;
+                
+            }
+            
+            .in-img
+            {
+            
+                width:350px;
+                height:250px;
+                border-radius:30px 10px;
+                padding: 10px;
+                
+            }
+            
+            
+            
+            .content
+            {
+                font-style: italic;
+                text-align:justify;
+            }
+            
+            body
+            {
+              background-image: url(".png");
+              margin: 10px 50px;
+              
+                
+            }
+            
+            h3,h4
+            {
+                font-style: italic;
+                text-decoration: underline;
+                
+            }
+            
+            .logo
+            {
+                float:left;
+                width: 250px;
+                height: 55px;
+                margin:10px;
+                border-radius: 22px 2px;
+                margin-top: 20px;
+                
+            }
+            
+             header {
+            background-color: rgb(16, 55, 131);
+            color: white;
+            padding: 16px;
+            text-align: center;
+            position: fixed;
+            top: 0;
+            left:0%;
+            width: 100%;
+            
+        }
+        
+        footer {
+            background-color: rgb(16, 55, 131);
+            color: white;
+            padding: 10px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            left:0%;
+        }
+        
+           .nav
+            {
+                position: fixed;
+                top:0;
+                left:0;    
+                width: 100%;
+                border-right: 3px solid grey;
+                list-style: none;
+                padding: 0px;
+                margin: 0px;
+                overflow: hidden;
+                background-color: rgb(16, 55, 131);
+            }
+            
+            li a
+            {
+             display:block;
+             color:white;
+             text-align: center;
+             padding: 10px 5px;
+             text-decoration:none;
+             float:left;
+             top:8px;
+            
+            }
+            
+            li a:hover
+            {
+            background-color:rgb(155, 175, 217);
+            }
+            
+            .lname
+            {
+                font-family: sans-serif ;
+                font-size: 15px;
+                
+            }
+            
+              .dropdown-content 
+                                {
+                                    display:none;       
+                                }
+            
+           .dropdown:hover .dropdown-content
+                        {
+                         display:inline;
+                        }
+            </style>
+        
+    <body>
+        <ul class="nav">
+        <li><a href="#"><img src="footerlogo.png"  class="logo"><p class="lname"> </img></li></a><br><br><br>
+                <li><a href="index.html">Home</li></a>
+                <li><a href="aboutus.html" method="post">About Us</li></a>
+                <li><a href="academics.html">Academics</li></a>
+                <li><a href="admission.html">Admissions</li></a>
+                <li><a href="newsandevents.html">News and Events</li></a>
+                <li><a href="gallery.html">Gallery </li></a>
+                <li><a href="faculty.html">Faculty and Staffs </li></a>
+                <li><a href="contactus.html">Contact Us</li></a>
+                <li class="dropdown" style="float:right">
+                <a href="studentsportal.html" class="dropbtn">Students Portal</a></li>                
+                <li style="float:right"><a href="login.html">Staff Login</a></li>
+            </ul>
+        <div class="news">
+            
+            <h3>News & Events</h3> <br>
+                
+                <h4>Annual Highlights:</h4>
+                
+                <p class="content">
+                     At Phoenix High School, every day brings new opportunities for growth, creativity, and celebration. Our calendar of events is designed to keep students engaged beyond the classroom and expose them to a variety of experiences.
+
+                </p>
+                
+                  <table >
+
+                        <tr>
+                            <td><img src="news2.jpg" class="in-img"/></td>
+                            <td><img src="news1.jpg" class="in-img"/></td>
+                            <td><img src="news3.jpg" class="in-img"/></td>
+                            <td><img src="news4.jpg" class="in-img"/></td>
+                        </tr>
+              
+                  </table> <br>
+                <ul type="disc">
+                <li>Annual Day & Cultural Fest: A grand celebration of art, dance, drama, and music.</li>
+                <li>Sports Meet: Fostering discipline, fitness, and teamwork.</li>
+                <li>Science & Innovation Fair: Hands-on experiments, model exhibitions, and innovation projects.</li>
+                <li>Community Service Programs: Social awareness drives, charity campaigns, and environmental initiatives.</li>
+                <li>Workshops & Seminars: Career counseling, leadership training, and skill-development sessions.</li>
+                <li>Inter-School Competitions: Debates, quizzes, arts, and sports where students represent Phoenix with pride.
+</li>
+                <li>The News & Events section keeps parents, alumni, and the community updated with student achievements, upcoming programs, and important announcements.</li>
+            </ul>
+              
+
+        </div>
+         <footer>
+        <p>&copy; 2025 Phoenix High School. All rights reserved.</p>
+    </footer>
+    </body>
+</html>

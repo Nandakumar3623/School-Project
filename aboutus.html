@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>About Us</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="logo.png">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+        <link rel="stylesheet" href="style.css" type="text/css"/>
+
+        <style>
+            
+            .about
+            {
+                text-align: left;
+                text-wrap:balance;
+                font-family:sans-serif;
+                font-size:16px;
+                letter-spacing:1px;
+                padding-top: 10px;
+                   
+            }
+            
+            .bimage
+            {
+                
+                float:left;
+                width: 350px;
+                margin:20px;
+                border-radius: 80px 10px;
+                
+            }
+            
+            .moto
+            {
+               font-style:normal;
+               font-weight: bold;
+               font-size: 14px;  
+               align-content:center;
+            }
+            
+            .content
+            {
+                font-style:normal;
+                text-align:justify;
+                font-family: sans-serif;
+                
+            }
+            
+            body
+            {
+              background-image: url("");
+              margin: 100px 50px;
+              background-repeat:no-repeat;
+                
+            }
+            
+            h2
+            {
+                font-style: italic;
+                text-decoration: underline;
+            }
+            
+            
+        
+        header {
+            background-color: rgb(16, 55, 131);
+            color: white;
+            padding: 16px;
+            text-align: center;
+            position: fixed;
+            top: 0;
+            left:0%;
+            width: 100%;
+            
+        }
+        
+        footer {
+            background-color: rgb(16, 55, 131);
+            color: white;
+            padding: 10px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            left:0%;
+        }
+           
+        h3
+        {
+         font-family: sans-serif;
+         font-size: 25px;
+         font-style:italic;
+         text-decoration: underline;
+         
+        }
+            
+            .logo
+            {
+                float:left;
+                width: 250px;
+                height: 55px;
+                margin:10px;
+                border-radius: 22px 2px;
+                margin-top: 20px;
+                
+            }
+            
+              .nav
+            {
+                position: fixed;
+                top:0;
+                left:0;    
+                width: 100%;
+                border-right: 3px solid grey;
+                list-style: none;
+                padding: 0px;
+                margin: 0px;
+                overflow: hidden;
+                background-color: rgb(16, 55, 131);
+            }
+            
+            li a
+            {
+             display:block;
+             color:white;
+             text-align: center;
+             padding: 10px 5px;
+             text-decoration:none;
+             float:left;
+             top:8px;
+            
+            }
+            
+            li a:hover
+            {
+            background-color:rgb(155, 175, 217);
+            }
+            
+            .lname
+            {
+                font-family: sans-serif ;
+                font-size: 15px;
+                
+            }
+            
+              .dropdown-content 
+                                {
+                                    display:none;       
+                                }
+            
+           .dropdown:hover .dropdown-content
+                        {
+                         display:inline;
+                        }
+            </style>
+        
+    <body>
+           
+         <ul class="nav">
+        <li><a href="index.html"><img src="footerlogo.png"  class="logo"><p class="lname"> </img></li></a><br><br><br>
+                <li><a href="index.html">Home</li></a>
+                <li><a href="aboutus.html" method="post">About Us</li></a>
+                <li><a href="academics.html">Academics</li></a>
+                <li><a href="admission.html">Admissions</li></a>
+                <li><a href="newsandevents.html">News and Events</li></a>
+                <li><a href="gallery.html">Gallery </li></a>
+                <li><a href="faculty.html">Faculty and Staffs </li></a>
+                <li><a href="contactus.html">Contact Us</li></a>
+                <li class="dropdown" style="float:right">
+                <a href="studentsportal.html" class="dropbtn">Students Portal</a></li>                
+                <li style="float:right"><a href="login.html">Staff Login</a></li>
+            </ul><ul class="nav">
+        <li><a href="#"><img src="footerlogo.png"  class="logo"><p class="lname"> </img></li></a><br><br><br>
+                <li><a href="index.html">Home</li></a>
+                <li><a href="aboutus.html" method="post">About Us</li></a>
+                <li><a href="academics.html">Academics</li></a>
+                <li><a href="admission.html">Admissions</li></a>
+                <li><a href="newsandevents.html">News and Events</li></a>
+                <li><a href="gallery.html">Gallery </li></a>
+                <li><a href="faculty.html">Faculty and Staffs </li></a>
+                <li><a href="contactus.html">Contact Us</li></a>
+                <li class="dropdown" style="float:right">
+                <a href="studentsportal.html" class="dropbtn">Students Portal</a></li>                
+                <li style="float:right"><a href="login.html">Staff Login</a></li>
+            </ul>
+   
+   
+        <div class="about">
+            
+        <h3>About Us</h3>
+
+        <p class="content"><img src="aboutus.jpeg"  class="bimage"</img><strong>At Phoenix High School,</strong> we believe education is the most powerful tool to transform lives. True to the spirit of the Phoenix, a symbol of renewal and strength, our school inspires students to rise, learn, and achieve their full potential.
+
+Catering to students from Grade 6 to Grade 10, Phoenix High School provides a safe, inclusive, and stimulating learning environment. We focus on academic excellence, personal growth, and value-based education, ensuring every child develops the skills to face tomorrow’s challenges with confidence.
+
+We believe that education is more than academics—it is about nurturing curiosity, creativity, discipline, and responsibility. Our mission is to create responsible citizens and lifelong learners who embrace knowledge, creativity, discipline, and compassion. We combine the best of modern teaching methods with strong moral values, helping students not only excel in examinations but also grow as empathetic and confident individuals.</p>
+
+        <p class="moto">Our Vision: To empower students to become independent thinkers, lifelong learners, and responsible global citizens.
+        <br><br>Our Motto: “Igniting a Passion for Learning.”</p>
+        </div>
+        
+        <footer>
+        <p>&copy; 2025 Phoenix High School. All rights reserved.</p>
+    </footer>
+    </body>
+</html>

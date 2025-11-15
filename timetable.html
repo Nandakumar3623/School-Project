@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Time Table</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <style>
+            
+            body
+            {
+                font-family: cursive;
+                font-size: 18px;
+                font-style: italic;
+                background-image: url('records2.png');
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+                background-size: 100% 100%;
+                
+            }
+            
+            table 
+            {
+              margin-left: auto;
+              margin-right: auto;
+              border-color: white;
+             
+            }
+            
+            div 
+            {
+                text-align: center;
+                padding:30px;
+            }
+           
+             .container
+            {
+                text-align: center;
+                padding-top: 30px;
+                color: white;
+              
+            }
+            </style>
+        
+        <script>
+            
+            function showtable()
+            {
+                let selected=document.getElementById("select").value;
+                let tables=document.querySelectorAll("table");
+                tables.forEach(table=>table.style.display = "none");
+                document.getElementById(selected).style.display = "table";                
+            }
+          
+            </script>
+        
+    </head>
+    <body>
+        <div class="container">
+        <h2>School Timetable</h2>
+
+        <label><b>Choose Class</b></label><br>
+        <select id="select" onchange="showtable()">
+        <option value="class6">6th Standard</option>
+        <option value="class7">7th Standard</option>
+        <option value="class8">8th Standard</option>
+        <option value="class9">9th Standard</option>
+        <option value="class10">10th Standard</option>
+        
+        </select> 
+ <br><br>
+  
+  <table id="class6" border="1" cellpadding="10" style="display: table;">
+      <tr>
+      <th>Day</th><th>Period 1</th><th>Period 2</th><th>Period 3</th><th>Period 4</th>
+      <th>Period 5</th><th>Period 6</th><th>Period 7</th><th>Period 8</th>
+    </tr>
+  <tr><td>Monday</td><td>Tamil</td><td>English</td><td>Maths</td><td>Science</td><td>Social</td><td>Tamil</td><td>Maths</td><td>PET</td></tr>
+    <tr><td>Tuesday</td><td>English</td><td>Maths</td><td>Science</td><td>Tamil</td><td>Social</td><td>English</td><td>Science</td><td>EVS</td></tr>
+    <tr><td>Wednesday</td><td>Maths</td><td>Science</td><td>Tamil</td><td>English</td><td>Social</td><td>Maths</td><td>Science</td><td>PET</td></tr>
+    <tr><td>Thursday</td><td>Science</td><td>Social</td><td>English</td><td>Tamil</td><td>Maths</td><td>Science</td><td>Social</td><td>EVS</td></tr>
+    <tr><td>Friday</td><td>Tamil</td><td>Maths</td><td>English</td><td>Science</td><td>Social</td><td>Maths</td><td>Tamil</td><td>PET</td></tr>
+  </table>
+
+ 
+ 
+  <table id="class7" border="1" cellpadding="10" style="display: none;">
+    <tr>
+      <th>Day</th><th>Period 1</th><th>Period 2</th><th>Period 3</th><th>Period 4</th>
+      <th>Period 5</th><th>Period 6</th><th>Period 7</th><th>Period 8</th>
+    </tr>
+    <tr><td>Monday</td><td>Maths</td><td>Science</td><td>Tamil</td><td>English</td><td>Social</td><td>Maths</td><td>Science</td><td>PET</td></tr>
+    <tr><td>Tuesday</td><td>Tamil</td><td>English</td><td>Maths</td><td>Science</td><td>Social</td><td>Tamil</td><td>Maths</td><td>EVS</td></tr>
+    <tr><td>Wednesday</td><td>English</td><td>Maths</td><td>Science</td><td>Tamil</td><td>Social</td><td>English</td><td>Science</td><td>PET</td></tr>
+    <tr><td>Thursday</td><td>Science</td><td>Social</td><td>Maths</td><td>English</td><td>Tamil</td><td>Science</td><td>Maths</td><td>EVS</td></tr>
+    <tr><td>Friday</td><td>Tamil</td><td>English</td><td>Maths</td><td>Science</td><td>Social</td><td>Tamil</td><td>Maths</td><td>PET</td></tr>
+  </table>
+
+
+  <table id="class8" border="1" cellpadding="10" style="display: none;">
+    <tr>
+      <th>Day</th><th>Period 1</th><th>Period 2</th><th>Period 3</th><th>Period 4</th>
+      <th>Period 5</th><th>Period 6</th><th>Period 7</th><th>Period 8</th>
+    </tr>
+    <tr><td>Monday</td><td>Tamil</td><td>Maths</td><td>English</td><td>Science</td><td>Social</td><td>EVS</td><td>Maths</td><td>English</td></tr>
+        <tr><td>Tuesday</td><td>English</td><td>Science</td><td>Maths</td><td>Social</td><td>Tamil</td><td>EVS</td><td>Science</td><td>PET</td></tr>
+        <tr><td>Wednesday</td><td>Social</td><td>Maths</td><td>Tamil</td><td>English</td><td>Science</td><td>EVS</td><td>Maths</td><td>English</td></tr>
+        <tr><td>Thursday</td><td>Maths</td><td>English</td><td>Science</td><td>Tamil</td><td>Social</td><td>EVS</td><td>Science</td><td>PET</td></tr>
+        <tr><td>Friday</td><td>English</td><td>Tamil</td><td>Maths</td><td>Science</td><td>Social</td><td>EVS</td><td>Maths</td><td>Tamil</td></tr>
+  </table>
+
+ 
+  <table id="class9" border="1" cellpadding="10" style="display: none;">
+    <tr>
+      <th>Day</th><th>Period 1</th><th>Period 2</th><th>Period 3</th><th>Period 4</th>
+      <th>Period 5</th><th>Period 6</th><th>Period 7</th><th>Period 8</th>
+    </tr>
+    <tr><td>Monday</td><td>Science</td><td>Social</td><td>English</td><td>Tamil</td><td>Maths</td><td>Science</td><td>Social</td><td>EVS</td></tr>
+    <tr><td>Tuesday</td><td>Tamil</td><td>Maths</td><td>Science</td><td>Social</td><td>English</td><td>Maths</td><td>Science</td><td>PET</td></tr>
+    <tr><td>Wednesday</td><td>English</td><td>Maths</td><td>Tamil</td><td>Science</td><td>Social</td><td>English</td><td>Maths</td><td>EVS</td></tr>
+    <tr><td>Thursday</td><td>Maths</td><td>English</td><td>Science</td><td>Tamil</td><td>Social</td><td>Maths</td><td>Science</td><td>PET</td></tr>
+    <tr><td>Friday</td><td>Social</td><td>Tamil</td><td>Maths</td><td>Science</td><td>English</td><td>Social</td><td>Maths</td><td>EVS</td></tr>
+  </table>
+
+ 
+  <table id="class10" border="1" cellpadding="10" style="display: none;">
+    <tr>
+      <th>Day</th><th>Period 1</th><th>Period 2</th><th>Period 3</th><th>Period 4</th>
+      <th>Period 5</th><th>Period 6</th><th>Period 7</th><th>Period 8</th>
+    </tr>
+    <tr><td>Monday</td><td>Social</td><td>Tamil</td><td>Maths</td><td>English</td><td>Science</td><td>Social</td><td>Tamil</td><td>PET</td></tr>
+    <tr><td>Tuesday</td><td>Maths</td><td>English</td><td>Science</td><td>Social</td><td>Tamil</td><td>Maths</td><td>English</td><td>EVS</td></tr>
+    <tr><td>Wednesday</td><td>Tamil</td><td>Maths</td><td>English</td><td>Science</td><td>Social</td><td>Tamil</td><td>Maths</td><td>PET</td></tr>
+    <tr><td>Thursday</td><td>Science</td><td>Social</td><td>Maths</td><td>Tamil</td><td>English</td><td>Science</td><td>Maths</td><td>EVS</td></tr>
+    <tr><td>Friday</td><td>English</td><td>Maths</td><td>Tamil</td><td>Science</td><td>Social</td><td>English</td><td>Maths</td><td>PET</td></tr>
+  </table>
+        </div>
+    </body>
+</html>

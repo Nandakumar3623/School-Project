@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Phoenix High School</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="logo.png">
+     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+        <style>
+            
+            body
+            {
+                background-image: url('login.jpg');
+                background-size: 100% 100%;
+                background-repeat:repeat;
+                background-attachment:fixed;
+                
+            }
+            
+            h1
+            {
+             font-family:cursive;   
+             font-size:50px;
+            }
+            
+            td
+            {
+             text-align: center;   
+             font-family: cursive;
+             font-size: 20px;
+             font-weight: bold;
+            }
+            
+            .txt
+            {
+                border-radius: 15px;
+                border-width: 2px;
+            }
+          
+            .end
+            {
+                text-align: center;
+                padding:2px;
+                margin-top: 100px;
+                
+            }
+            
+            .start{
+              font-size:15px;
+              color:inherit;
+              text-decoration: underline;
+              
+            }
+            
+            .start a:hover 
+            {
+             color: white;
+                    }
+            
+            .in-img
+            {
+                margin-bottom: 50px;
+            }
+            
+            </style>
+            
+            <script>
+            
+             function info()
+             {
+               let user=document.getElementById("user").value;
+               let pwd=document.getElementById("pwd").value;
+               
+               if(user==="" || pwd==="")
+               {
+                   alert("Fields Shouldn't be Empty");
+               }
+               
+            
+             }            
+            </script>
+    </head>
+    <body>
+        <form action="login.jsp" method="post">
+        <table border="0" width="100%" height=550px>
+            
+            <tr>
+             <td rowspan="2">
+                 <img src="logo.png" width="380px" height="250px" class="in-img"></img>
+             </td>  
+            
+            <td>
+            <label>Username:</label><input type='text' name='username' id="user" class="txt" required/><br><br>
+            <label>Password:</label> <input type='password' name='password' id="pwd" class="txt" required/><br><br>
+            <input type="submit" value="Login" class="txt" onclick="info();"/>
+            <input type="reset" value="Reset" class="txt"/><br><br>
+            <p class="start"><a href="signup.html">New User? Register Here</a></p>
+            </td>
+            
+            </tr>
+       </table>
+         </form>
+
+            <footer>
+                <p class="end">
+                &copy Copyright All Rights Reserved 2025
+            </p>
+            </footer>
+    </body>
+    
+</html>

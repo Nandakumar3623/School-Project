@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<!--
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Servlet.java to edit this template
+-->
+<html>
+    <head>
+        <title>Phoenix High School</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="logo.png">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
+        <style>
+               
+            .center
+            {
+               margin-left:auto;
+               margin-right:auto;
+               margin-top: 120px;
+               margin-bottom:80px;
+            }
+            
+            table,th,tr
+            {
+             
+                margin:50px 50px;
+                border-collapse: separate;   
+                border: 3px groove #b5c6e0;
+                border-radius: 20px 1px;        
+                padding: 10px 10px;
+                border-spacing: 10px 10px; 
+                background-color: #eff1f3;
+                
+            }
+            
+            td,tr
+            {
+                padding:10px;
+                height:50px;
+                width:100px;
+                text-align:justify;
+                          
+            }
+            
+            label
+            {
+             width:350px;
+             
+            }
+        
+            th{
+                text-align:center;
+                padding: 10px;
+               
+            }
+          
+            .txt
+            {
+                width: 200px;
+                height: 50px;
+            }
+            
+               .logo
+            {
+                float:left;
+                width: 250px;
+                height: 55px;
+                margin:10px;
+                border-radius: 22px 2px;
+                margin-top: 20px;
+                
+            }
+            
+              .nav
+            {
+                position: fixed;
+                top:0;
+                left:0;    
+                width: 100%;
+                border-right: 3px solid grey;
+                list-style: none;
+                padding: 0px;
+                margin: 0px;
+                overflow: hidden;
+                background-color: rgb(16, 55, 131);
+            }
+            
+           header {
+            background-color: rgb(16, 55, 131);
+            color: white;
+            padding: 16px;
+            text-align: center;
+            position: fixed;
+            top: 0;
+            left:0%;
+            width: 100%;
+            
+        }
+            
+            footer {
+            background-color: rgb(16, 55, 131);
+            color: white;
+            padding: 10px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            left:0%;
+        }
+        
+        th
+        {
+           background-color: #b5c6e0;
+           font-family:Sans-serif;
+           font-size: 18px;
+        }
+        
+        tr,td
+        {
+             background-color: #ebf4f5;
+             border-radius: 10px 1px;
+             border: 3px groove #b5c6e0;
+             
+        }
+        
+       input[type="text"]
+       {
+            width: 370px;
+       }
+       
+       select
+       {
+           width: 370px;
+           height: 25px;
+       }
+      
+        .home
+        {
+           font-size: 15px;
+           font-family: sans-serif;
+           font-weight: bolder;
+        }
+        
+        </style>
+    
+      
+    </head>
+    <body>
+        <ul class="nav">
+        <li><a href="#"><img src="footerlogo.png"  class="logo"><p class="lname"> </img></li></a><br><br><br>
+            </ul>
+   
+     <form action="insertpage.jsp" method="post">
+        <table class="center" >
+                    <thead>
+                        
+                         <tr>
+                            <th colspan="2">Insert Student Records</th>
+                            
+                        </tr>
+                        <tr>
+                            <th colspan="2">Basic Personal Information</th>
+                            
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td ><label>Roll No</label> <input type="text" name="rollno" required/></td>
+                            <td><label>Name</label> <input type="text" name="stdname" required/></td>
+                        </tr>
+                        <tr>
+                            <td><label>Date of Birth</label><input type="date" name="dob" required/></td>
+                            <td><label>Gender</label><br>
+                            <input type="radio" name="gender" value="Male"> Male</input>
+                            <input type="radio" name="gender" value="Female"> Female</input>
+                        </td>
+                        </tr>
+                        <tr>
+                            <td><label>Nationality</label><input type="text" name="nationality" required/></td>
+                            <td><label>Religion</label><select name="religion" >
+                                    <option value="Hindu">Hindu</option>
+                                    <option value="Christian">Christian</option>
+                                    <option value="Muslim">Muslim</option>
+                                    <option value="Sikhism">Sikhism</option>
+                                    <option value="Buddhism">Buddhism</option>
+                                    <option value="Jainism">Jainism</option>
+                                </select></td>
+                        </tr>
+                        <tr>
+                            
+                            <td><label>Blood Group </label><select name="bloodgroup">
+                                    <option value="O+">O+</option>
+                                    <option value="O-">O-</option>
+                                    <option value="A+">A+</option>
+                                    <option value="A-">A-</option>
+                                    <option value="B+">B+</option>
+                                    <option value="B-">B-</option>
+                                    <option value="AB+">AB+</option>
+                                    <option value="AB-">AB-</option>
+                                </select></td>
+                         <td><label>Identification Mark </label><input type="text" name="identitymark" required/></td>
+                        </tr>
+                   </tbody>
+                   
+                        <thead>
+                        <tr>
+                            <th colspan="2">Address Information</th> 
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><label>Present Address</label><textarea name="presentaddress" rows="4" cols="50" required>
+                                </textarea></td>
+                        <td><label>Permanent Address</label><textarea name="permanentaddress" rows="4" cols="50" required>
+                                    </textarea></td>
+                        </tr>
+                    
+                            </tbody>
+                     <thead>
+                        <tr >
+                            <th colspan="2">Parent/Guardian Details</th> 
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><label>Father's Name</label><input type="text" name="fathername" required/></td>
+                            <td><label>Mother's Name </label><input type="text" name="mothername" required/></td>
+                            
+                        </tr>
+                        <tr>
+                            <td><label>Father's Occupation</label><input type="text" name="fatheroccupation" required/></td>
+                            <td><label>Mother's Occupation</label><input type="text" name="motheroccupation" required/></td>
+                            
+                        </tr>
+                         <tr>
+                           <td><label>Father's Annual Income</label> <input type="text" name="fatherincome" required/></td>
+                           <td><label>Mother's Annual Income</label> <input type="text" name="motherincome" required/></td>
+                            
+                        </tr>
+                        <tr>
+                           <td><label>Parents Mobile Number</label><input type="text" name="parentnumber" required/></td>
+                           <td><label>Parents Email Id</label> <input type="text" name="parentmail" required/></td>
+                        </tr>
+                        
+                        <tr>
+                            <td><label>Guardian Name </label><input type="text" name="guardianname" required/></td>
+                            <td><label>Guardian Number </label><input type="text" name="guardiannumber" required/></td>
+                        </tr>
+                        
+                    </tbody>
+                    
+                    <thead>
+                        <tr>
+                            <th colspan="2">Academic Details</th> 
+                        </tr>
+                    </thead>
+                    <tbody>
+                            <tr>
+                                <td> <label>Admission Number </label><input type="text" name="admissionno" required></td>
+                                
+                                <td> <label>Date of Admission</label> <input type="date" name="doa" ></td>
+                                
+                                 
+                           
+                            <tr> 
+                                 
+                                 <td><label>Class</label><select name="std">
+                                    <option value= "6th">6th</option>
+                                    <option value= "7th">7th</option>
+                                    <option value= "8th">8th</option>
+                                    <option value= "9th">9th</option>
+                                    <option value= "10th">10th</option>
+                                    
+                                </select></td>
+                                
+                                    
+                                 
+                                 <td><label>Mother Tongue</label> <select name="mothertongue">
+                                    <option value= "Tamil">Tamil</option>
+                                    <option value= "English">English</option>
+                                    <option value= "Hindi">Hindi</option>
+                                     
+                                </select></td>
+                        </tr>
+                        
+                           
+                       
+                            <tr>
+                                <td> <label>Previous School Attended</label> <input type="text" name="prevschool"required></td>
+                                <td> <label>Medium of Instruction</label> <input type="text" name="moi"required></td>
+                            </tr>
+                        </tbody>
+                        
+                          
+                         <thead>
+                                 <tr>
+                                        <th colspan="2">Co-curricular Activities/Health information's</th>
+
+                                  </tr>
+                          </thead>
+                                <tbody>
+                                    <tr>
+                          <td ><label>Participation in Sports/Achievements/Awards</label><textarea name="sports" rows="3" cols="50" required></textarea></td>
+                                        
+             <td ><label>Medical Conditions/Physically challenged</label><textarea name="medicals" rows="3" cols="50" required></textarea></td> 
+             
+                                 </tr>
+                                 
+                                  
+   <td colspan='2' style="text-align: center"><input type="submit" name="" value="Save & Submit"></input> <input type="reset" value="Reset"></input>
+       
+       <div class="home" style="text-align: right;">
+  <a href="records.html" style="color: blue;">Back to Homepage</a><div class="home" style="text-align: right;">
+
+       
+                            </td>
+                       </table> 
+                    </form>
+        
+  
+       <footer>
+           <p>&copy; 2025 Phoenix High School. All rights reserved.</p> 
+   
+    </footer>
+        
+        
+               </body>  
+                
+                </html>
+                

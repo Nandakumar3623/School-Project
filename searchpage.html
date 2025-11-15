@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Search</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <link rel="icon" type="image/x-icon" href="logo.png">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/dist/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script> 
+        <style>
+         body
+            {
+                font-family: sans-serif;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height:100vh;
+                margin:0;
+                
+            } 
+          
+            
+            .container
+            {
+            padding: 40px;
+            width: 100%;
+            max-width:200px;
+            text-align: center;
+            background-color: #ebf5df;
+            }
+           
+              .logo
+            {
+                float:left;
+                width: 250px;
+                height: 55px;
+                margin:10px;
+                border-radius: 22px 2px;
+                margin-top: 20px;
+                
+            }
+            
+              .nav
+            {
+                position: fixed;
+                top:0;
+                left:0;    
+                width: 100%;
+                border-right: 3px solid grey;
+                list-style: none;
+                padding: 0px;
+                margin: 0px;
+                overflow: hidden;
+                background-color: rgb(16, 55, 131);
+            }
+            
+           header {
+            background-color: rgb(16, 55, 131);
+            color: white;
+            padding: 16px;
+            text-align: center;
+            position: fixed;
+            top: 0;
+            left:0%;
+            width: 100%;
+            
+        }
+            
+            footer {
+            background-color: rgb(16, 55, 131);
+            color: white;
+            padding: 10px;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            left:0%;
+        }
+        
+       table
+            {
+             
+                margin-top:120px;
+                margin-bottom: 80px;
+                border-collapse: separate;   
+                border: 3px groove #b5c6e0;
+                border-radius: 30px 1px;        
+                border-spacing:20px 40px; 
+                background-color: #eff1f3;
+                
+            }
+        
+          th
+            {
+           
+                border-collapse: separate;   
+                border: 3px groove #b5c6e0;
+                border-radius: 20px 1px;        
+                padding: 20px 5px;
+                border-spacing: 10px 10px; 
+                background-color: #eff1f3;
+                text-align: center;
+                font-family: sans-serif;
+                font-size: 18px;
+                 background-color: #b5c6e0;
+            }
+       
+               tr
+            {
+                border-collapse: collapse;   
+                border: 1px groove #b5c6e0;  
+                padding: 20px 5px; 
+                background-color: #eff1f3;
+                 font-size: 15px;
+            }
+       
+            
+            input[type="text"]
+            {
+            width: 150px;
+            }
+            
+            
+           .home
+        {
+           font-size: 15px;
+           font-family: sans-serif;
+           font-weight: bolder;
+           
+          
+        }
+           
+</style>
+        
+    </head>
+    <body>
+         <ul class="nav">
+        <li><a href="#"><img src="footerlogo.png"  class="logo"><p class="lname"> </img></li></a><br><br><br>
+            </ul>
+      <form action="searchpage.jsp" method="post">
+    <table>
+        <tr>
+            <th colspan="2">Search Records</th>
+        </tr>
+        <tr>
+            <td><label>Enter Rollno</label> <input type="text" name="rollno" required></td>
+        </tr>
+        <tr align="center">
+            <td colspan="2">
+                <input type="submit" value="Search" name="search">
+                <input type="reset" value="Reset"><br><br>
+                <div class="home" style="text-align: right;">
+  <a href="records.html" style="color: blue;">Back to Homepage</a><div class="home" style="text-align: right;">
+            </td>
+        </tr>
+    </table>
+</form>
+         <footer>
+        <p>&copy; 2025 Phoenix High School. All rights reserved.</p>
+    </footer>
+    </body>
+</html>

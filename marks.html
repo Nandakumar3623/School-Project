@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Marks</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+             input[type="text"] 
+                 {
+                 width:50px; 
+                 height: 20px; 
+                 margin: 0px;
+                 
+                 }
+                 
+                 table
+                 {
+                     margin-left: auto;
+                     margin-right: auto;
+                     width:300px;
+                     border-color: white;
+                     color: white;
+                 }
+                 
+                 body
+                 {
+                    padding-top: 70px;
+                    font-family: cursive;
+                    font-size: 20px;
+                    background-image: url('records2.png');
+                    font-style: italic;
+                    background-repeat: no-repeat;
+                    background-attachment: fixed;
+                    background-size: 100% 100%;
+                 }
+                 
+                  td,h4 {
+                         text-align: center;
+                         padding: 5px;
+                     }
+            
+            </style>
+    </head>
+    <body>
+        <form action="marks.jsp" method="post">
+          
+             <table border="1">
+                 <thead>
+                     <tr>
+                         <th colspan="2"><h4>Add Student Marks</h4></th>
+                         
+                     </tr>
+                 </thead>
+                 <tbody>
+                     
+                     <tr>
+                         <td colspan="2"><label>Enter the Rollno</label> <input type="text" name="rollno"</td>
+                     </tr>
+                     <tr>
+                         <td><label>Tamil</label></td>
+                         <td><input type="text" name="tamil"</td>
+                     </tr>
+                     <tr>
+                         <td><label>English</label></td>
+                         <td><input type="text" name="english"</td>
+                     </tr>
+                     <tr>
+                         <td><label>Maths</label></td>
+                         <td><input type="text" name="maths"</td>
+                     </tr>
+                     <tr>
+                         <td><label>Science</label></td>
+                         <td><input type="text" name="science"</td>
+                     </tr>
+                     <tr>
+                         <td><label>Social Science</label></td>
+                         <td><input type="text" name="socialscience"</td>
+                     </tr>
+                     <tr >
+                         <td colspan="3"><input type="submit" value="Save"</td>
+                         <input type="reset" value="Clear"</td>
+                         
+                     </tr>
+                 </tbody>
+             </table>
+
+          </form>
+    </body>
+</html>

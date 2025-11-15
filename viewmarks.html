@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Results</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            
+             table
+             {
+                     margin-left: auto;
+                     margin-right: auto;
+                     width:400px;
+                     border-color: white;
+                     border-width: 5px;
+                     border-radius: 20px;
+                     color: white;
+                     height: 200px;
+                     border-collapse:initial;
+                     border-spacing:2px;
+                     
+             }
+                 
+                 body,p
+                 {
+                    padding-top:100px;
+                    font-family: cursive;
+                    font-size: 25px;
+                    background-image: url('records2.png');
+                    font-style: italic;
+                    color: white;
+                    background-repeat: no-repeat;
+                    background-attachment: fixed;
+                    background-size: 100% 100%;
+                 }
+                 
+                  td,p {
+                         text-align: center;
+                         padding: 5px;
+                     }
+                     
+                input[type="text"] 
+                 {
+                 width:100px; 
+                 height:25px; 
+                 margin: 0px;
+                 
+                 }
+            
+            </style>
+    </head>
+    <body>
+        <form action="viewmarks.jsp" method="post">
+            <p><u>Examination Results</u></p>
+            <table border="2">
+                <tbody>
+                    <tr>
+                        <td><label>Enter Your Rollno</label>
+                            <input type="text" name="rollno"/><br><br>
+                <input type="submit" value="Show Results"/>
+                        </td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            </form>
+    </body>
+</html>
